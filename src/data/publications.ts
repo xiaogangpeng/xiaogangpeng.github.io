@@ -40,7 +40,7 @@ export const publications: Publication[] = [
     venue: 'preprint',
     year: 2026,
     image: '/images/projects/MESSI_teaser.gif',
-    // starsRepo: 'neu-3dvi/MESSI',
+    starsRepo: 'neu-3dvi/MESSI',
     links: [
       { label: 'arXiv', href: 'https://arxiv.org/pdf/2611.33011' },
       { label: 'Code', href: 'https://github.com/neu-3dvi/MESSI' },
