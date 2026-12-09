@@ -67,6 +67,7 @@ export const profile = {
     // 'Computer Vision',
     // 'Deep Learning',
     'Character Animation',
+    'Humanoid Control',
     'Physics-based Simulation',
     'Human Behavior Modeling',
     'Physical AI',
@@ -75,6 +76,7 @@ export const profile = {
   bioHtml: [
     'I am a PhD student at the <a href="https://www.khoury.northeastern.edu/">Khoury College of Computer Sciences</a>, <a href="https://northeastern.edu/">Northeastern University</a>, supervised by <a href="https://jianghz.me/">Prof. Huaizu Jiang</a>. Before that, I received my Bachelor’s and Master’s degrees from <a href="https://iimc.hdu.edu.cn/index">Hangzhou Dianzi University</a>.',
     'My research centers on <strong>character animation</strong>, <strong>physics-based simulation</strong>, and <strong>human behavior modeling</strong>, working toward <strong>physical AI</strong>. In my spare time I take photos and videos — some of my small works are on my <a href="https://xiaogangpeng.github.io/blogs/dist">personal blog</a>.',
+    '<strong class="text-accent">I am actively seeking <strong>PhD internship opportunities</strong> in <strong>human behavior modeling</strong>, including Whole-Body Dexterous Loco-Manipulation and Humanoid Control. If you are interested in my research, please feel free to contact me via email.</strong>',
   ],
 
   socials: [
