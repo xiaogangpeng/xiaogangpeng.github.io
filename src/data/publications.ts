@@ -31,7 +31,7 @@ export const publications: Publication[] = [
     title: 'MESSI: Multi-Expert Soccer Skill Integration for Physics-Based Character Control',
     short: 'MESSI',
     authors: [
-      { name: 'Xiaogang Peng', me: true },
+      { name: 'Xiaogang Peng', me: true, equal: true },
       { name: 'Jiaqi Zou', equal: true },
       { name: 'Lei Zhong' },
       { name: 'Sirui Xu' },
